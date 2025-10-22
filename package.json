@@ -1,0 +1,24 @@
+{
+  "name": "internet_tools_2025",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "Midterm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kavya00008"
+  },
+  "license": "MIT",
+  "author": "Kavya Goyal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "scss-build": "scss --no-source-map scss:css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.93.2",
+    "scss": "^0.2.4"
+  }
+}

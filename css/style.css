@@ -1,0 +1,86 @@
+
+header {
+    background-color: #444;
+    color: white;
+    padding: 10px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-left a {
+    color: red;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.nav-right button {
+    margin-left: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+
+main {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    padding: 20px;
+    gap: 20px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.right-align {
+    justify-content: flex-end;
+}
+
+#numberInput {
+    width: 100%;
+    font-size: 2rem;
+    padding: 10px;
+}
+
+#resultScreen {
+    width: 100%;
+    height: 80px;
+    background-color: #332703;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    background-color: #444;
+    color: white;
+    padding: 10px 0;
+}
+
+/* Dark mode */
+body[data-bs-theme-value="dark"] {
+    background-color: #121212;
+    color: white;
+}
+
+body[data-bs-theme-value="dark"] header,
+body[data-bs-theme-value="dark"] footer {
+    background-color: #1f1f1f;
+}

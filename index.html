@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavya Goyal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="mb-5 bg-light-gray">
+        <nav class="navbar">
+            <div class="nav-left d-flex justify-content-between align-items-center">
+                <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank">HTML5</a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">JavaScript</a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">CSS</a>
+            </div>
+            <div class="nav-right d-flex justify-content-end">
+                <button data-bs-theme-value="dark" id="darkModeBtn">Dark</button>
+                <button data-bs-theme-value="light" id="lightModeBtn">Light</button>
+                <button id="contactBtn">Contact Me</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="row mb-4">
+            <div class="col left">
+                <p class="text-primary">
+                    Factorial<br>Calculator.<br>
+                    n! = 1 × 2 × 3 ... × n<br>
+                    e.g. 5! = 120
+                </p>
+            </div>
+            <div class="col right">
+                <input type="number" id="numberInput" class="form-control" placeholder="Enter a number">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col left text-end">
+                <button id="enterBtn" class="btn btn-primary">Enter</button>
+            </div>
+            <div class="col right">
+                <div id="resultScreen" class="border p-2"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-5 text-center">
+        <p>Simple Factorial Calculator &copy; 2025</p>
+    </footer>
+
+    <!-- ✅ Scripts -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/darkmodetoggle.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
